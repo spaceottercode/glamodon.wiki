@@ -40,13 +40,15 @@ On Windows 7-Zip supports the creation of tar files but this is untested.
 
 To add stickers to your image, import a tar file like the one created above. An example tar file named `stickers.tar` is also included in the same folder the script is found in.
 
-If imported, the first 32 stickers will be added to your sticker list below your pic.
+If imported, the first 32<sup>1</sup> stickers will be added to your sticker list below your pic.
 
 Click one to add one to your pic and move it around. 
 
 To resize a sticker click the plus sign that appears above it when you hover over it.
 
 To remove a sticker click the x sign that appears above it when you hover over it.
+
+> Up to 32 pngs will be imported from a single tar file. However, all together, you can add more and more stickers from other tar files. This limit of 32 stickers per tar will probably be lifted in future releases.
 
 # Notes
 
