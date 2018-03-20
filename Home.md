@@ -8,3 +8,9 @@ You can add your own stickers or use the ones included in `stickers.tar`. To add
 
 You can also add your own filters but this isn't documented at this moment.
 
+> 1. Glam extends the following websites:
+>  * mastodon.social
+>  * mastodon.art
+>  * mstdn.io
+>
+> But you can add your site by editing the @include or @match lines at the top of the script
