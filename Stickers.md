@@ -34,7 +34,15 @@ This creates a `mystickers.tar` file in the same folder
 
 ### Windows
 
-On Windows 7-Zip supports the creation of tar files but this is untested.
+On Windows you can use programs like 7-Zip that support the creation of tar files.
+
+For example if 7Z was installed in C:\Program Files\ you can run 7z on the command prompt as follows:
+
+~~~
+C:\Program Files\7-Zip\7z.exe a -ttar fileout.tar image1.png image2.png ...
+~~~
+
+
 
 # Adding Stickers
 
